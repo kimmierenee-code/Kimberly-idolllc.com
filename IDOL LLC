@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDOL Interior Design Operations & Logistics</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #8b4513; /* Brown tone to match flyer */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1, h2 {
+            color: #8b4513;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .service-item {
+            flex: 1 1 300px;
+            margin: 10px;
+            padding: 15px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .contact {
+            text-align: center;
+            margin-top: 40px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>IDOL Interior Design Operations & Logistics</h1>
+        <p>Happy New Year 2026! Elevating Your Design Visions</p>
+    </header>
+    
+    <div class="container">
+        <section id="summary">
+            <h2>About IDOL</h2>
+            <p>As 2026 begins, visionary design deserves an equally sophisticated procurement partner. Founded in 2020 by Kimberly, IDOL supports discerning Interior Designers and Design Houses with white-glove purchasing, meticulous order management, and flawlessly coordinated logistics for commercial and high-end residential projects.</p>
+            <p>From rare artisan furnishings to bespoke FF&E, we ensure every piece is sourced with intention, delivered with precision, and tracked with uncompromising attention to detail—so your clients experience nothing less than excellence!</p>
+            <p>Recently relocated to the Scottsdale area from Colorado, we're excited to expand our services locally.</p>
+        </section>
+        
+        <section id="services">
+            <h2>Procurement & Logistic Services</h2>
+            <div class="services">
+                <div class="service-item">
+                    <h3>Purchase Orders & Tracking</h3>
+                    <p>Streamlined procurement: Expertise in sourcing high-quality materials and furnishings from trusted suppliers.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Financial Management</h3>
+                    <p>Processing all vendor invoices, filing freight claims, and ensuring financial clarity.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Reporting & Communication</h3>
+                    <p>Proactive communication and updates at every stage of your projects.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Proposal & Project Management</h3>
+                    <p>Managing and generating proposals and RFQs for seamless project execution.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Problem Solving & Quality Assurance</h3>
+                    <p>Payment reconciliation and quality assurance to resolve issues efficiently.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Client Invoicing</h3>
+                    <p>Processing client invoices for products and reimbursables.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Procurement Consulting</h3>
+                    <p>Expert advice tailored to your unique needs.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Adept in Various Design Platforms</h3>
+                    <p>Expertise in Studio WebWare and other platforms for seamless integration.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="contact">
+            <h2>Contact Kimberly</h2>
+            <p>Mobile: 720-936-7651 (Call or Text)</p>
+            <p>Email: <a href="mailto:Kimberly@idollc.com">Kimberly@idollc.com</a></p>
+            <p>Let's work together to turn your creative vision into a stunning reality!</p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 IDOL Interior Design Operations & Logistics. All rights reserved.</p>
+    </footer>
+</body>
+</html>
